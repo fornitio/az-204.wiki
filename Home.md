@@ -1,1 +1,1 @@
-Welcome to the az-204 wiki!
+Tests az-204 wiki!
